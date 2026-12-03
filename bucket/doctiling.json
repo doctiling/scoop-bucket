@@ -1,14 +1,14 @@
 {
   "$comment": "Scoop manifest for the doctiling bucket. Publish: copy into the doctiling/scoop-bucket repo as bucket/doctiling.json. checkver/autoupdate keep url+hash current per release.",
-  "version": "0.95.0",
+  "version": "0.96.0",
   "description": "Editorial studio for documents and the AI agents that read them — self-hosted",
   "homepage": "https://doctiling.app",
   "license": "Proprietary",
   "depends": [
     "nodejs-lts"
   ],
-  "url": "https://github.com/doctiling/releases/releases/download/v0.95.0/doctiling-standalone.tar.gz",
-  "hash": "73aa2085f0bef2a5ae7cd0c0d78807871967b0a34ea9cc2c818917f835db680e",
+  "url": "https://github.com/doctiling/releases/releases/download/v0.96.0/doctiling-standalone.tar.gz",
+  "hash": "ac31e2ddc2c5e2c9fa34a64f526a00d1111b98455193ab9428055416ae8d7ac9",
   "post_install": [
     "& powershell -ExecutionPolicy Bypass -File \"$dir\\scripts\\self-host\\scoop-setup.ps1\" -AppDir \"$dir\""
   ],
